@@ -10,6 +10,17 @@ It combines:
 - per-agent traffic and cost visibility
 - bring-your-own-agent adapters for local CLIs and provider-backed runtimes
 
+## Screenshots
+
+<p>
+  <a href="docs/images/Squadron_1.webp">
+    <img src="docs/images/Squadron_1.webp" alt="Squadron AI overview screenshot" width="360" />
+  </a>
+  <a href="docs/images/Squadron_2.webp">
+    <img src="docs/images/Squadron_2.webp" alt="Squadron AI workflow screenshot" width="360" />
+  </a>
+</p>
+
 ## Stack
 
 - Runtime: Bun + TypeScript
