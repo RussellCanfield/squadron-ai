@@ -1,0 +1,26 @@
+{
+  "name": "squadron-ai",
+  "private": true,
+  "packageManager": "bun@1.3.9",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n web,api -c auto \"bun --cwd apps/web dev\" \"bun --cwd apps/api dev\"",
+    "dev:web": "bun --cwd apps/web dev",
+    "dev:api": "bun --cwd apps/api dev",
+    "build": "bun run build:web && bun run build:api",
+    "build:web": "bun --cwd apps/web build",
+    "build:api": "bun --cwd apps/api build",
+    "lint": "bun --cwd apps/web lint && bun --cwd apps/api lint",
+    "typecheck": "tsc -p packages/tsconfig.json --noEmit && bun --cwd apps/web tsc --noEmit && bun --cwd apps/api tsc --noEmit",
+    "reset-db": "bun --cwd apps/api reset-db"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.10",
+    "@types/node": "^24.12.0",
+    "concurrently": "^9.2.1",
+    "typescript": "~5.9.3"
+  }
+}

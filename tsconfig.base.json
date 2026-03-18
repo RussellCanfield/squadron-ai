@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "moduleDetection": "force",
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "baseUrl": ".",
+    "paths": {
+      "@squadron/shared": [
+        "packages/shared/src/index.ts"
+      ],
+      "@squadron/agent-runtime": [
+        "packages/agent-runtime/src/index.ts"
+      ],
+      "@squadron/adapter-claude-code": [
+        "packages/adapter-claude-code/src/index.ts"
+      ],
+      "@squadron/adapter-codex": [
+        "packages/adapter-codex/src/index.ts"
+      ],
+      "@squadron/adapter-copilot-cli": [
+        "packages/adapter-copilot-cli/src/index.ts"
+      ],
+      "@squadron/adapter-langchain": [
+        "packages/adapter-langchain/src/index.ts"
+      ]
+    }
+  }
+}
